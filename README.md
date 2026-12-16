@@ -23,8 +23,8 @@ diagnosis or treatment.**
     <th>TotalSegmentator</th>
   </tr>
   <tr>
-    <td><img src="Screenshots/SlimFormerPlusPlus-3D.gif" width="400" alt="Rotating 3D view of the 9 organs segmented by SlimFormer++"></td>
-    <td><img src="Screenshots/TotalSegmentator-3D.gif" width="400" alt="Rotating 3D view of the same 9 organs segmented by TotalSegmentator"></td>
+    <td><img src="Screenshots/SlimFormerPlusPlus-3D.gif" width="360" alt="Rotating 3D view of the 9 organs segmented by SlimFormer++"></td>
+    <td><img src="Screenshots/TotalSegmentator-3D.gif" width="360" alt="Rotating 3D view of the same 9 organs segmented by TotalSegmentator"></td>
   </tr>
 </table>
 
