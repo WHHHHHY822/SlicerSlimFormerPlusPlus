@@ -87,11 +87,17 @@ class SlimFormerPlusPlus(ScriptedLoadableModule):
         self.parent.contributors = ["Yang Hong (University of Exeter)"]
         self.parent.helpText = (
             "Automatic segmentation of 9 abdominal organs in CT images with SlimFormer++ "
-            "(Mamba-free implementation, trained on 5,195 AbdomenAtlas 1.0 CT scans): liver, spleen, left and "
-            "right kidney, gallbladder, stomach, pancreas, aorta and inferior vena cava. "
-            "<b>Standard</b> mode works on 1.5 mm voxels and is the most accurate. <b>Fast</b> mode works on 3 mm "
-            "voxels; it is several times faster and less accurate, mostly on scans that show only part of the "
-            "abdomen. Both run on the CPU; an NVIDIA GPU is used if present. "
+            "(Mamba-free implementation): liver, spleen, left and "
+            "right kidney, gallbladder, stomach, pancreas, aorta and inferior vena cava.<br>"
+            "<b>Training data:</b> AbdomenAtlas 1.0, a public set of 5,195 abdominal CT scans.<br>"
+            "<b>Efficiency:</b> 6.0 M parameters and 482 GFLOPs per 128x128x128 input, about a tenth of the "
+            "parameters and a fifth of the computation of the smallest network it was compared with (STU-Net, "
+            "nnU-Net ResEnc L, MedNeXt), with the highest mean Dice (85.1 %) on 743 TotalSegmentator CT scans not "
+            "used for training.<br>"
+            "<b>Standard</b> mode works on 1.5 mm voxels and is the most accurate (about 1 min for the Panoramix "
+            "sample CT on a laptop CPU). <b>Fast</b> mode works on 3 mm voxels (about 15 s); it is less accurate, "
+            "mostly on scans that show only part of the abdomen. Both run on the CPU; an NVIDIA GPU is used if "
+            "present. "
             "The first run installs PyTorch and nnU-Net into Slicer and downloads the network weights.<br>"
             f"<b>{DISCLAIMER}</b><br>"
             'See the <a href="https://github.com/WHHHHHY822/SlicerSlimFormerPlusPlus">documentation</a>.'

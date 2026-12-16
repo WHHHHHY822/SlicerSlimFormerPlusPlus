@@ -6,6 +6,12 @@ gallbladder, stomach, pancreas, aorta and inferior vena cava. It runs on an
 ordinary CPU, with no GPU needed (an NVIDIA GPU is used if present), on
 Windows, macOS and Linux.
 
+The network was trained on [AbdomenAtlas 1.0](https://github.com/MrGiovanni/AbdomenAtlas),
+a public set of 5,195 abdominal CT scans. With 6.0 M parameters it has about a
+tenth of the parameters and a fifth of the computation of the smallest network
+it was compared with, and the highest mean Dice
+([table below](#accurate-with-few-parameters)).
+
 **For research use only. Not a medical device; do not use the results for
 diagnosis or treatment.**
 
@@ -13,9 +19,10 @@ diagnosis or treatment.**
 
 ## Accurate with few parameters
 
-All networks trained on AbdomenAtlas 1.0 and tested on the same 743 CT scans
-(the TotalSegmentator v2.0.1 scans of the Touchstone Benchmark, not used for
-training). Mean Dice and NSD (1.5 mm tolerance) over the 9 organs.
+All networks trained on AbdomenAtlas 1.0 (5,195 CT scans) and tested on the
+same 743 CT scans (the TotalSegmentator v2.0.1 scans of the Touchstone
+Benchmark, not used for training). Mean Dice and NSD (1.5 mm tolerance) over
+the 9 organs.
 
 | Network | Parameters (M) | GFLOPs | Dice (%) | NSD (%) |
 | --- | ---: | ---: | ---: | ---: |
