@@ -17,6 +17,19 @@ diagnosis or treatment.**
 
 ![SlimFormer++ segmentation of the Panoramix sample CT in 3D Slicer](Screenshots/Screenshot01.png)
 
+<table>
+  <tr>
+    <th>SlimFormer++</th>
+    <th>TotalSegmentator</th>
+  </tr>
+  <tr>
+    <td><img src="Screenshots/SlimFormerPlusPlus-3D.gif" width="400" alt="Rotating 3D view of the 9 organs segmented by SlimFormer++"></td>
+    <td><img src="Screenshots/TotalSegmentator-3D.gif" width="400" alt="Rotating 3D view of the same 9 organs segmented by TotalSegmentator"></td>
+  </tr>
+</table>
+
+The same abdominal CT segmented by both tools, 9 organs in 3D.
+
 ## Accurate with few parameters
 
 All networks trained on AbdomenAtlas 1.0 (5,195 CT scans) and tested on the
